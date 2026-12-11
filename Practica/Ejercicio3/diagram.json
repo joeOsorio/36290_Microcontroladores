@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "author": "Joshua Osorio Osorio",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sg_seg",
+      "top": -200,
+      "left": 380,
+      "attrs": {
+        "common": "cathode",
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sg_dec",
+      "top": -200,
+      "left": 460,
+      "attrs": {
+        "common": "cathode",
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_ss",
+      "top": -200,
+      "left": 120,
+      "attrs": {
+        "color": "green",
+        "label": "START/STOP"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_rst",
+      "top": -200,
+      "left": 220,
+      "attrs": {
+        "color": "red",
+        "label": "RESET"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "sg_seg:A",
+      "mega:37",
+      "green",
+      []
+    ],
+    [
+      "sg_dec:A",
+      "mega:49",
+      "blue",
+      []
+    ],
+    [
+      "sg_seg:B",
+      "mega:36",
+      "green",
+      []
+    ],
+    [
+      "sg_dec:B",
+      "mega:48",
+      "blue",
+      []
+    ],
+    [
+      "sg_seg:C",
+      "mega:35",
+      "green",
+      []
+    ],
+    [
+      "sg_dec:C",
+      "mega:47",
+      "blue",
+      []
+    ],
+    [
+      "sg_seg:D",
+      "mega:34",
+      "green",
+      []
+    ],
+    [
+      "sg_dec:D",
+      "mega:46",
+      "blue",
+      []
+    ],
+    [
+      "sg_seg:E",
+      "mega:33",
+      "green",
+      []
+    ],
+    [
+      "sg_dec:E",
+      "mega:45",
+      "blue",
+      []
+    ],
+    [
+      "sg_seg:F",
+      "mega:32",
+      "green",
+      []
+    ],
+    [
+      "sg_dec:F",
+      "mega:44",
+      "blue",
+      []
+    ],
+    [
+      "sg_seg:G",
+      "mega:31",
+      "green",
+      []
+    ],
+    [
+      "sg_dec:G",
+      "mega:43",
+      "blue",
+      []
+    ],
+    [
+      "sg_seg:D",
+      "mega:30",
+      "green",
+      []
+    ],
+    [
+      "sg_dec:D",
+      "mega:42",
+      "blue",
+      []
+    ],
+    [
+      "sg_seg:P",
+      "mega:29",
+      "green",
+      []
+    ],
+    [
+      "sg_dec:P",
+      "mega:41",
+      "blue",
+      []
+    ],
+    [
+      "sg_seg:COM",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "sg_dec:COM",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btn_ss:1.l",
+      "mega:2",
+      "gray",
+      []
+    ],
+    [
+      "btn_ss:2.r",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btn_rst:1.l",
+      "mega:3",
+      "gray",
+      []
+    ],
+    [
+      "btn_rst:2.r",
+      "mega:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

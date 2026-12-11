@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "author": "Joshua Osorio Osorio",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r0",
+      "top": -260,
+      "left": 420,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -200,
+      "left": 420,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -140,
+      "left": 420,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -300,
+      "left": 540,
+      "attrs": {
+        "color": "red",
+        "label": "LED1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -300,
+      "left": 590,
+      "attrs": {
+        "color": "red",
+        "label": "LED2"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": -300,
+      "left": 640,
+      "attrs": {
+        "color": "yellow",
+        "label": "LED3"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led4",
+      "top": -300,
+      "left": 690,
+      "attrs": {
+        "color": "yellow",
+        "label": "LED4"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led5",
+      "top": -300,
+      "left": 740,
+      "attrs": {
+        "color": "green",
+        "label": "LED5"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led6",
+      "top": -300,
+      "left": 790,
+      "attrs": {
+        "color": "green",
+        "label": "LED6"
+      }
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "stepper1",
+      "top": 140,
+      "left": 860,
+      "attrs": {
+        "size": "17",
+        "arrow": "orange"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot_luz",
+      "top": 330,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw1",
+      "top": -130,
+      "left": 120,
+      "attrs": {
+        "value": ""
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -190,
+      "left": 230,
+      "attrs": {
+        "volume": "0.3"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "mega:22",
+      "r0:1",
+      "orange",
+      []
+    ],
+    [
+      "mega:23",
+      "r1:1",
+      "green",
+      []
+    ],
+    [
+      "mega:24",
+      "r2:1",
+      "blue",
+      []
+    ],
+    [
+      "led1:A",
+      "r0:2",
+      "orange",
+      []
+    ],
+    [
+      "led1:C",
+      "r1:2",
+      "green",
+      []
+    ],
+    [
+      "led2:A",
+      "r1:2",
+      "green",
+      []
+    ],
+    [
+      "led2:C",
+      "r0:2",
+      "orange",
+      []
+    ],
+    [
+      "led3:A",
+      "r1:2",
+      "green",
+      []
+    ],
+    [
+      "led3:C",
+      "r2:2",
+      "blue",
+      []
+    ],
+    [
+      "led4:A",
+      "r2:2",
+      "blue",
+      []
+    ],
+    [
+      "led4:C",
+      "r1:2",
+      "green",
+      []
+    ],
+    [
+      "led5:A",
+      "r0:2",
+      "orange",
+      []
+    ],
+    [
+      "led5:C",
+      "r2:2",
+      "blue",
+      []
+    ],
+    [
+      "led6:A",
+      "r2:2",
+      "blue",
+      []
+    ],
+    [
+      "led6:C",
+      "r0:2",
+      "orange",
+      []
+    ],
+    [
+      "stepper1:A+",
+      "mega:37",
+      "red",
+      []
+    ],
+    [
+      "stepper1:A-",
+      "mega:36",
+      "green",
+      []
+    ],
+    [
+      "stepper1:B+",
+      "mega:35",
+      "blue",
+      []
+    ],
+    [
+      "stepper1:B-",
+      "mega:34",
+      "black",
+      []
+    ],
+    [
+      "pot_luz:SIG",
+      "mega:A3",
+      "purple",
+      []
+    ],
+    [
+      "pot_luz:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "pot_luz:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "sw1:2",
+      "mega:2",
+      "orange",
+      []
+    ],
+    [
+      "sw1:3",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "sw1:1",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "bz1:2",
+      "mega:9",
+      "green",
+      []
+    ],
+    [
+      "bz1:1",
+      "mega:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

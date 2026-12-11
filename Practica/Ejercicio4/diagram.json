@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "author": "Joshua Osorio Osorio",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "stepper1",
+      "top": 120,
+      "left": 760,
+      "attrs": {
+        "size": "17",
+        "arrow": "orange"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": 330,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_dir",
+      "top": -170,
+      "left": 380,
+      "attrs": {
+        "color": "green",
+        "label": "DIR"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_modo",
+      "top": -170,
+      "left": 480,
+      "attrs": {
+        "color": "blue",
+        "label": "MODO"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "stepper1:A+",
+      "mega:37",
+      "red",
+      []
+    ],
+    [
+      "stepper1:A-",
+      "mega:36",
+      "green",
+      []
+    ],
+    [
+      "stepper1:B+",
+      "mega:35",
+      "blue",
+      []
+    ],
+    [
+      "stepper1:B-",
+      "mega:34",
+      "black",
+      []
+    ],
+    [
+      "pot1:SIG",
+      "mega:A0",
+      "purple",
+      []
+    ],
+    [
+      "pot1:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "pot1:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "btn_dir:1.l",
+      "mega:2",
+      "gray",
+      []
+    ],
+    [
+      "btn_dir:2.r",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btn_modo:1.l",
+      "mega:3",
+      "gray",
+      []
+    ],
+    [
+      "btn_modo:2.r",
+      "mega:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

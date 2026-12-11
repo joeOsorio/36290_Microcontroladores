@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "author": "Joshua Osorio Osorio",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-a4988",
+      "id": "drv1",
+      "top": -170,
+      "left": 420,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "stepper1",
+      "top": -260,
+      "left": 560,
+      "attrs": {
+        "size": "17",
+        "arrow": "orange"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": 300,
+      "left": 420,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "drv1:STEP",
+      "mega:10",
+      "orange",
+      []
+    ],
+    [
+      "drv1:DIR",
+      "mega:11",
+      "green",
+      []
+    ],
+    [
+      "drv1:ENABLE",
+      "mega:12",
+      "gray",
+      []
+    ],
+    [
+      "drv1:RESET",
+      "drv1:SLEEP",
+      "gray",
+      []
+    ],
+    [
+      "drv1:VDD",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drv1:GND",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "drv1:VMOT",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "drv1:2B",
+      "stepper1:A-",
+      "green",
+      []
+    ],
+    [
+      "drv1:2A",
+      "stepper1:A+",
+      "red",
+      []
+    ],
+    [
+      "drv1:1A",
+      "stepper1:B+",
+      "blue",
+      []
+    ],
+    [
+      "drv1:1B",
+      "stepper1:B-",
+      "black",
+      []
+    ],
+    [
+      "pot1:SIG",
+      "mega:A8",
+      "purple",
+      []
+    ],
+    [
+      "pot1:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "pot1:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

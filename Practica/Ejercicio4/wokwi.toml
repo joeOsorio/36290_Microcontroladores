@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = 'bin\main.elf'
+elf = 'bin\main.elf'

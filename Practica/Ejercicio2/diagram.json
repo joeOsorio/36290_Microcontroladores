@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "author": "Joshua Osorio Osorio",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -150,
+      "left": 120,
+      "attrs": {
+        "color": "white",
+        "label": "LED"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -80,
+      "left": 180,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": 300,
+      "left": 420,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -150,
+      "left": 380,
+      "attrs": {
+        "color": "blue",
+        "label": "MODO"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "mega:9",
+      "r1:2",
+      "green",
+      []
+    ],
+    [
+      "r1:1",
+      "led1:A",
+      "green",
+      []
+    ],
+    [
+      "led1:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "pot1:SIG",
+      "mega:A8",
+      "purple",
+      []
+    ],
+    [
+      "pot1:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "pot1:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "btn1:1.l",
+      "mega:3",
+      "gray",
+      []
+    ],
+    [
+      "btn1:2.r",
+      "mega:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
